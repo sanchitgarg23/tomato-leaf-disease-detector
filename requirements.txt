@@ -1,0 +1,12 @@
+# Python 3.11
+torch>=2.4,<3
+torchvision>=0.19
+huggingface_hub>=0.24
+ImageHash>=4.3
+Pillow>=10
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+scipy>=1.11
+gradio>=6.0
+pandas>=2.0

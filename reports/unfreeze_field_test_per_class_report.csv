@@ -1,0 +1,12 @@
+class,precision,recall,f1,images
+Bacterial_spot,0.5000,0.2857,0.3636,7
+Early_blight,0.3103,1.0000,0.4737,9
+Late_blight,0.4167,0.5556,0.4762,9
+Leaf_Mold,0.0000,0.0000,0.0000,6
+Septoria_leaf_spot,0.4615,0.6000,0.5217,10
+Spider_mites,0.0000,0.0000,0.0000,0
+Target_Spot,0.0000,0.0000,0.0000,0
+Yellow_Leaf_Curl_Virus,0.5000,0.4000,0.4444,5
+Mosaic_virus,0.0000,0.0000,0.0000,10
+Healthy,0.5000,0.1250,0.2000,8
+macro average,,,0.3100,64

@@ -1,0 +1,12 @@
+{
+  "Bacterial_spot": "Remove badly spotted leaves, water at the base rather than overhead, and use clean seed and tools.",
+  "Early_blight": "Remove affected lower leaves, mulch to stop soil splash, water at the base, and rotate crops each year.",
+  "Late_blight": "It spreads fast in cool, wet weather: remove infected plants (do not compost them) and keep leaves dry.",
+  "Leaf_Mold": "Improve airflow and lower humidity by pruning and spacing plants, and water at the base.",
+  "Septoria_leaf_spot": "Remove spotted lower leaves, mulch against soil splash, avoid wetting the foliage, and rotate crops.",
+  "Spider_mites": "Check the underside of leaves, rinse plants with water, and avoid letting them dry out in hot weather.",
+  "Target_Spot": "Prune for airflow, water at the base, clear fallen leaves, and rotate crops.",
+  "Yellow_Leaf_Curl_Virus": "Whiteflies spread it and it cannot be cured: remove infected plants and control whiteflies.",
+  "Mosaic_virus": "It cannot be cured and spreads by touch: remove infected plants and wash hands and tools after handling them.",
+  "Healthy": "No disease signs found: keep watering at the base, give plants room for airflow, and check leaves regularly."
+}

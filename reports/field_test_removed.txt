@@ -1,0 +1,5 @@
+external/plantdoc/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg  ~  external/plantdoc/train/Tomato leaf bacterial spot/bacterial-canker3x2400-2ia1kgd.jpg  (0 bits, as is)
+external/plantdoc/test/Tomato leaf bacterial spot/tomato_V8.jpg  ~  external/plantdoc/train/Tomato Septoria leaf spot/tomato_V8.jpg  (0 bits, as is)
+external/plantdoc/test/Tomato leaf late blight/18c.jpg  ~  external/plantdoc/train/Tomato leaf late blight/late_blight1.jpg  (0 bits, as is)
+external/plantdoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg  ~  external/plantdoc/train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg  (0 bits, as is)
+external/plantdoc/test/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg  ~  external/plantdoc/train/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg  (0 bits, as is)

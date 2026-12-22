@@ -1,0 +1,12 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+external/
+space/
+models/*.pt
+!models/best.pt
+field_test/*/
+reports/*field_test_worst_errors.png
+.claude/
